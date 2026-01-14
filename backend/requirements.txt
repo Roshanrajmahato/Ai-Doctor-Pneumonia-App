@@ -1,0 +1,11 @@
+flask==3.0.3
+flask-cors==6.0.2
+numpy==1.26.4
+keras==3.8.0
+tensorflow==2.18.0
+pillow==10.4.0
+python-dotenv
+groq==0.24.0
+pydub==0.25.1
+gtts==2.5.4
+gunicorn==23.0.0
